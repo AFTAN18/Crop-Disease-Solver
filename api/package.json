@@ -1,0 +1,14 @@
+{
+  "name": "cropguard-api",
+  "version": "1.0.0",
+  "description": "CropGuard AI — REST API for crop disease detection",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
